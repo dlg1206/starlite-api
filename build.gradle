@@ -1,6 +1,6 @@
 plugins {
     id 'java'
-    id 'org.springframework.boot' version '4.2.0'
+    id 'org.springframework.boot' version '4.2.1'
     id 'io.spring.dependency-management' version '1.1.7'
 }
 
@@ -24,7 +24,7 @@ test {
 dependencies {
     annotationProcessor 'org.projectlombok:lombok'
     compileOnly 'org.projectlombok:lombok'
-    implementation 'org.mnode.ical4j:ical4j:4.4.0'
+    implementation 'org.mnode.ical4j:ical4j:4.5.2'
     implementation 'com.github.ben-manes.caffeine:caffeine:3.3.1'
     implementation 'org.apache.commons:commons-lang3'
     implementation 'tools.jackson.core:jackson-databind'
